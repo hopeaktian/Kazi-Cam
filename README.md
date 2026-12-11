@@ -1,1 +1,1 @@
-# Kazi-Cam
+<img src="./assets/kazi_cam_icon_1024.png" width="128" alt="Kazi Cam Icon" />
